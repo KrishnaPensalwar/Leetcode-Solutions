@@ -39,6 +39,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/0069-sqrtx) |
+| [3625-stone-removal-game](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3625-stone-removal-game) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [4245-count-commas-in-range](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/4245-count-commas-in-range) |
@@ -72,6 +73,7 @@
 | ------- |
 | [1386-shift-2d-grid](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1386-shift-2d-grid) |
 | [2388-replace-elements-in-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/2388-replace-elements-in-an-array) |
+| [3625-stone-removal-game](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3625-stone-removal-game) |
 ## Number Theory
 |  |
 | ------- |
