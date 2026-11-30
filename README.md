@@ -16,6 +16,7 @@
 | [1231-replace-elements-with-greatest-element-on-right-side](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1231-replace-elements-with-greatest-element-on-right-side) |
 | [1256-rank-transform-of-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1256-rank-transform-of-an-array) |
 | [1386-shift-2d-grid](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1386-shift-2d-grid) |
+| [1459-apply-discount-every-n-orders](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
@@ -50,6 +51,7 @@
 | [0073-set-matrix-zeroes](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1256-rank-transform-of-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1256-rank-transform-of-an-array) |
+| [1459-apply-discount-every-n-orders](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2388-replace-elements-in-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/2388-replace-elements-in-an-array) |
 ## Matrix
@@ -124,4 +126,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
+## Design
+|  |
+| ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
