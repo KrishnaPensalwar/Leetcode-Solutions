@@ -30,11 +30,13 @@
 | [1222-remove-covered-intervals](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1222-remove-covered-intervals) |
 | [1256-rank-transform-of-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1256-rank-transform-of-an-array) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4179-largest-even-number](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/4179-largest-even-number) |
 ## Math
 |  |
@@ -54,6 +56,7 @@
 | [1459-apply-discount-every-n-orders](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2388-replace-elements-in-an-array](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/2388-replace-elements-in-an-array) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -130,4 +133,12 @@
 |  |
 | ------- |
 | [1459-apply-discount-every-n-orders](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/1459-apply-discount-every-n-orders) |
+## Greedy
+|  |
+| ------- |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KrishnaPensalwar/Leetcode-Solutions/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
